@@ -11,7 +11,7 @@ A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-cont
 1. **Test first.** Print the [25 mm clip](OreTileV7_1/V7.1%20Clip%20sample%2025%20mm.stl) or [30 mm clip](OreTileV7_1/V7.1%20Clip%20sample%2030%20mm.stl) with the [rim sample](OreTileV7_1/Rim%20sample.stl). Use PETG for the clip. Check ten release cycles before a full print.
 2. **Choose a base.** Use the [25 mm compact base](OreTileV7_1/V7.1%20Base%2025%20mm.stl) for low-profile connections or the [30 mm standard base](OreTileV7_1/V7.1%20Base%2030%20mm.stl) for extra wiring room. For a broken V7 shell with intact ledges, try the side-printed repair tabs instead.
 3. **Print one lid.** Use the [four-color A1 project](OreTileV7/Summit-A1.3mf) with your own machine settings, or use the [single-material STL](OreTileV7/Summit%20-%20single%20material.stl). For other multicolor slicers, import Meadow, Slate, Ochre and Snow from OreTileV7 as one multipart object.
-4. **Assemble.** Follow the [illustrated PDF](OreTileV7/Ore-Tile-V7-Guide.pdf), substituting the V7.1 base and clip sample. See the [LCD and ESP32 mounts](OreTileV6_1), [dock, probe plate, gauge and Gerbers](OreTileV6), and [wiring diagram](OreTileV6/Wiring.png).
+4. **Assemble.** Follow the [illustrated V7.1 guide](OreTileV7/Ore-Tile-V7-Guide.pdf). Pages 3-5 cover base selection, reinforced clip testing and broken-tab repair. See the [LCD and ESP32 mounts](OreTileV6_1), [dock, probe plate, gauge and Gerbers](OreTileV6), and [wiring diagram](OreTileV6/Wiring.png).
 
 ![Clip section and repair foot](OreTileV7_1/Tab%20comparison.png)
 
