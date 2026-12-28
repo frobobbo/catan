@@ -2,11 +2,28 @@
 
 A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-contact powered dock.
 
-**Start with the [V7.1 reinforced catches](OreTileV7_1/Readme.txt).** The original V7 tabs broke in use. The revised parts passed digital clearance checks. Their strength and service life still need physical testing.
+**[Open the V8.1 illustrated assembly guide](OreTileV8_1/Ore-Tile-V8.1-Guide.pdf)** · [Parts list](OreTileV8_1/Parts%20list.csv) · [Exploded view](OreTileV8_1/Exploded.png)
 
-![Four-color Summit lid on a compact base](OreTileV7/Summit.png)
+![V8.1 with shared playing spaces and optional shore](OreTileV8_1/Assembled.png)
 
-## Build or repair one tile
+## Build one V8.1 prototype
+
+1. [Print the fit tests](Downloads/V8.1-fit-tests.zip) and follow the [fit instructions](OreTileV8_1/Print%20and%20fit.txt). Verify the clips, magnet retention, road and building seats before printing a batch.
+2. [Download the build kit](Downloads/V8.1-build.zip) or choose one [20 mm base and matching lid](OreTileV8_1/STL). Use the [A1 project](OreTileV8_1/Summit%208.1%20-%20four%20color%20A1.3mf) or [four aligned meshes](OreTileV8_1/Color) for multicolor. [Playing pieces and shore strips](Downloads/V8.1-playing-pieces.zip) are available separately.
+3. Reuse the [V8 dock and gauges](OreTileV8/Release/STL) or [alternate dock sizes](OreTileV8/Release/Fits). Skip the older 25 and 30 mm bases and V7 lid. Use the [V6.1 mounts and V8 hardware](OreTileV8_1/Reference).
+4. Read the [board order notes](OreTileV8/Release/Boards/ORDER.txt) before submitting the [two PCB jobs](OreTileV8/Release/Boards). The dock is 1.00 mm thick and the round receiver is 1.60 mm. Follow the [wiring sheet](OreTileV8_1/Reference/V8%20wiring.pdf) with USB disconnected. Test one station first. Physical retention and multi-tile power distribution remain unverified.
+
+[Mechanical source](OreTileV8_1/Source) · [Board source and checks](OreTileV8/Release/Source). To rebuild the guide, run python OreTileV8_1/Source/guide.py with ReportLab, Pillow, PyMuPDF and Windows Segoe UI fonts in a full checkout.
+
+## Display test
+
+Open [TileSix.ino](TileSix/TileSix.ino) in Arduino IDE with the ESP32-C3 board selected, USB CDC on boot enabled, and the Adafruit GC9A01A and GFX libraries installed. With the tile off the dock, send 6 in Serial Monitor at 115200 baud to highlight the screen or 8 to reset it. GPIO20 also accepts digits at 9600 baud.
+
+The dock supplies power only. Disconnect USB before docking. With the controller disconnected, verify +5 V at the center contact relative to the outer ring. Switch off before moving the tile.
+
+## Earlier builds and repairs
+
+[V8 original assembly](OreTileV8/Release/V8%20build%20guide.pdf) · [V7.1 reinforced catches](OreTileV7_1/Readme.txt)
 
 1. **Test first.** Print the [25 mm clip](OreTileV7_1/V7.1%20Clip%20sample%2025%20mm.stl) or [30 mm clip](OreTileV7_1/V7.1%20Clip%20sample%2030%20mm.stl) with the [rim sample](OreTileV7_1/Rim%20sample.stl). Use PETG for the clip. Check ten release cycles before a full print.
 2. **Choose a base.** Use the [25 mm compact base](OreTileV7_1/V7.1%20Base%2025%20mm.stl) for low-profile connections or the [30 mm standard base](OreTileV7_1/V7.1%20Base%2030%20mm.stl) for extra wiring room. For a broken V7 shell with intact ledges, try the side-printed repair tabs instead.
@@ -15,13 +32,7 @@ A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-cont
 
 ![Clip section and repair foot](OreTileV7_1/Tab%20comparison.png)
 
-## Display test
-
-Open [TileSix.ino](TileSix/TileSix.ino) in Arduino IDE with the ESP32-C3 board selected, USB CDC on boot enabled, and the Adafruit GC9A01A and GFX libraries installed. With the tile off the dock, send 6 in Serial Monitor at 115200 baud to highlight the screen or 8 to reset it. GPIO20 also accepts digits at 9600 baud.
-
-The dock supplies power only. Disconnect USB before docking. With the controller disconnected, verify +5 V at the center contact relative to the outer ring. Switch off before moving the tile.
-
-## Regenerate and check the meshes
+## Regenerate the older meshes
 
 The print files are ready to use. To regenerate them, run these commands from the repository root in a Python environment.
 
@@ -31,4 +42,4 @@ python OreTileV7/build.py
 python OreTileV7_1/build.py
 ```
 
-The scripts overwrite their generated STLs. The V7 bases are retained for the repair fit checks. Use V7.1 for new prints. The 3MF project is supplied separately from mesh generation. Optional illustration scripts also use Pillow, SciPy, Numba and Windows fonts.
+The scripts overwrite their generated STLs. The V7 bases are retained for the repair fit checks. The 3MF project is supplied separately from mesh generation. Optional illustration scripts also use Pillow, SciPy, Numba and Windows fonts.
