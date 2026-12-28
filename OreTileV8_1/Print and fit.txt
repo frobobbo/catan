@@ -32,8 +32,8 @@ Do not enable supports in the latch sockets. Inspect the slot bridge.
    The seat is 18.0 across. Check both buildings and free removal.
 
 FULL PRINT
-• One Base 20mm. Choose D590, D600, D610 or D620 using your V8 magnet test
-  (5.90, 6.00, 6.10 or 6.20). The 6.00 version matches the default V8 dock.
+• One Base 20mm. Use D600 (6.00 mm bore confirmed for this build) with
+  the reference V8 dock.
   Use PETG, 4 walls, 20% infill, floor down. Inspect the bridges over USB
   and the four lower clip slots. Clear any strings and first-layer flare.
 • One matching lid. Pick ONE workflow. The 3MF uses a sample A1 profile.

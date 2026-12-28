@@ -9,11 +9,9 @@ force, wear, cable fit or printing tolerance test has been performed.
 PRINT
 1. Print STL/Magnet gauge, a magnet plug, Dock fit gauge and Receiver fit
    gauge at 100%. The rotor and dock use the same 6 x 2 mm discs. Check
-   bore fit with one loose magnet before insertion. Default 6.00 mm bore.
-   A printer that undersizes holes may need 6.10 or 6.20. Print the magnet
-   coupon with the holes facing down too, to check the dock bridge.
-2. Print ONE base and ONE dock. Use STL for 6.00 or replace just that pair
-   from Fits/D590, D610 or D620 for 5.90, 6.10 or 6.20. Do not scale.
+   bore fit with one loose magnet before insertion. Use the 6.00 mm D600 gauge.
+   Print the gauge with the hole facing down too, to check the dock bridge.
+2. Print ONE base and ONE dock from STL at 100% scale. Both use 6.00 mm bores.
 3. Add two clamps and twelve plugs from STL. Guide pages 3-4 cover assembly.
    No adhesive is specified. Select plug fit separately from bore diameter.
    Do not use a loose fit. The ribs are intentionally a slight interference.
@@ -38,6 +36,5 @@ gerbonara 1.5.0, ReportLab, PyMuPDF, Pillow, SciPy, Numba and Segoe UI fonts:
   python Source/verify.py         checks the exported copper and drills
   python Source/render.py         builds the illustration and standard STLs
   python Source/guide.py          updates drawings and the seven-page guide
-These commands overwrite generated files. V8_MAGNET_BORE can be set to
-5.9, 6.1 or 6.2 for the alternate STL sets. Unset it for the default build.
+These commands overwrite generated files.
 Keep the Reference directory for mechanical checks.

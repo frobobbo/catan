@@ -299,13 +299,6 @@ for a in angles:
     for i,obj in enumerate(pieces):
         assert (spin(up(obj,4),a)^(dock+pcb+ports+springs+wire)).volume()<1e-4,(a,i)
 save('Base 20mm - D600',tile)
-for magnet in [5.9,6.1,6.2]:
-    # change only the six magnet bores
-    o=tile
-    for a in angles:
-        o+=spin(cyl(38,0,.6,3.22,2.52),a)
-        o-=spin(well(38,0,.6,magnet),a)
-    save('Base 20mm - D%d'%round(100*magnet),o)
 # coupon pair contains one complete edge and its clip socket
 cliparea=block(50,0,-1,15,62.4,30)
 for name,obj in [('Base edge sample',tile),('Lid edge sample',lid)]:

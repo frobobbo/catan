@@ -8,12 +8,7 @@ from manifold3d import Manifold as M
 
 side = 63
 apothem = side*math.sqrt(3)/2
-import os
-magnet = float(os.environ.get('V8_MAGNET_BORE','6.00'))
-assert magnet in [5.9,6.0,6.1,6.2]
-if magnet!=6.0:
-    root=root.parent/'Fits'/('D%03d'%round(magnet*100))
-    root.mkdir(parents=True,exist_ok=True)
+magnet = 6.00
 bore = 2.0
 angles = range(0,360,60)
 def block(x,y,z,w,d,h):
@@ -156,12 +151,8 @@ for a in angles:
 clamp=block(-2,0,0,10,5.6,1.6)+block(-5.7,0,1.5,2.5,5.6,2.8)
 clamp-=cyl(0,0,-1,1.15,6)
 save('Receiver clamp - print 2',clamp)
-sample=block(0,0,0,54,14,4)
-for i,dia in enumerate([5.9,6,6.1,6.2]):
-    x=-19.5+13*i
-    sample-=well(x,0,.6,dia)
-    for k in range(i+1):sample-=cyl(x-3+2*k,-5.25,3.35,.6,1.5)
-save('Magnet gauge - 590 600 610 620',sample)
+sample=block(0,0,0,14,14,4)-well(0,0,.6)
+save('Magnet gauge - D600',sample)
 # small full diameter receiver and 24mm wide dock belt
 tray=read_mesh('Controller cradle V6.1')
 keeper=read_mesh('LCD keeper V6.1')

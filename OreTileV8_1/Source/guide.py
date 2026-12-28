@@ -101,7 +101,7 @@ txt(132,542,'Multimeter, depth gauge, M2 tap with stop, driver, plastic pick and
 end('Order two separate top-side assemblies. Read Boards/ORDER.txt first. Use a 1.00 mm dock board and a 1.60 mm receiver. Keep the receiver contact face free of solder and coating.')
 
 grid('Print the small tests first','Calibration     /     100% scale',[
-('01    Match the magnet bores','Print the magnet gauge in both orientations. Try one 6 × 2 disc when cool. One to four dots mark 5.90, 6.00, 6.10 and 6.20 mm. Look for firm thumb pressure without cracking the thin skin.'),
+('01    Match the magnet bores','The confirmed bore for this build is 6.00 mm (D600) for 6 × 2 discs. If printer settings change, test the gauge in both orientations. Use firm thumb pressure and check the skin for cracks.'),
 ('02    Test the plugs and PCB seats','Start with the 6.72 plug. Try 6.64 or 6.80 independently if necessary. Use both PCB fit gauges from the V8 STL folder. Remove burrs, then ease only a binding rib. Reject loose fits.'),
 ('03    Pair the two edge strips','Print Base edge sample and Lid edge sample. Hold their outer faces flush and align the sockets. Insert a standard clip from the side, long jaw below. The spine should sit just inside the face.'),
 ('04    Cycle the clip ten times','Release with a plastic pick at the lower relief. Push outward without prying on the ledge. Try Light if tight or Firm if loose. Change the detent variant without scaling. Replace any split or whitened clip.'),
@@ -110,8 +110,8 @@ grid('Print the small tests first','Calibration     /     100% scale',[
 'Use the same PETG, hole compensation and settings as the final print. Keep supports out of the latch sockets. Inspect the bridges before inserting a clip.')
 
 grid('Choose the matching print files','Print plan     /     0.4 mm nozzle     •     0.16–0.20 mm layers',[
-('01    One 20 mm base','Choose D590, D600, D610 or D620 in OreTileV8_1/STL for the measured bore. Print floor down in PETG with four walls and 20% infill. Clear first-layer flare, strings, the USB bridge and all four clip slots.'),
-('02    One V8 powered dock','Use the reference 4 mm seat for D600. Other docks are under OreTileV8/Release/Fits. Print rim up. Inspect the six well bridges. Use 0.10 mm or adaptive layers at the 1.1 mm floor and fine plug lips.'),
+('01    One 20 mm base','Use Base 20mm - D600.stl in OreTileV8_1/STL for the confirmed 6.00 mm bore. Print floor down in PETG with four walls and 20% infill. Clear first-layer flare, strings, the USB bridge and all four clip slots.'),
+('02    One V8 powered dock','Use the reference 4 mm seat for D600. Check that all six magnets sit behind intact skins. Print rim up. Inspect the six well bridges. Use 0.10 mm or adaptive layers at the 1.1 mm floor and fine plug lips.'),
 ('03    Clamps, plugs and mounts','Print two receiver clamps flat side down and twelve matching plugs. Reuse or print one V6.1 cradle and one keeper in PETG, flat as supplied with three walls. Clear the slots.'),
 ('04    One Summit 8.1 lid','For a single colour use the single-material STL. For the A1 project, check printer, filaments and purge tower before slicing. Print peaks up with the flat face on the bed. Inspect both 7.4 mm pocket bridges.'),
 ('05    Alternative colour workflow','Load all four Color STLs together as one multipart object. Preserve their coordinates. Assign Meadow green, Slate grey, Ochre gold and Snow ivory. Slice once and check that the bodies stay aligned.'),
