@@ -1,0 +1,59 @@
+ORE V7   /   Four-color alpine mine
+Print one V7 lid and one V7 base. Both replace V6 exterior parts.
+The V6.1 LCD keeper and controller cradle, V6 probe plate, gauge, dock,
+magnets, contact PCB and electronics stay the same. No perimeter screws.
+Keep the internal three M2 x 14, two M2 x 6 and two M2 x 8 screws.
+
+1   Test the snap first
+Print Clip sample in PETG and Rim sample in your intended lid material.
+Use supplied orientation, 100%, 0.2 mm layers, 4 walls and no support
+in the flex slots. Match the rim's stepped notch to the hook. Hold the
+rim level, push down at the edge and check the latch springs back.
+Test a few release cycles. Stop if the hook cracks, stays bent or whitens.
+The sample is a single free edge, so hold the inner side against the
+base wall like a full lid. Do not force the clips or scale the parts.
+
+2   Choose the base with the electronics assembled but unpowered
+Heights measured from the OUTSIDE bottom (the face touching the dock).
+Compare your existing V6 assembly to these limits, including wire bends.
+                                  Short             Standard
+Lid seating surface               25 mm              30 mm
+Clip top in slicer                28.8               33.8
+Suggested max over the pogo tails 17.4               22.4
+Suggested max over the ESP32      24                 29
+Keeper underside                  15.6               20.6
+Summit above tile bottom          61.6               66.6
+Summit above table on dock        69.6               74.6
+If measuring from the inside floor, subtract 3 mm from each limit.
+The 25 mm shell needs side-exit or similarly compact connections.
+Keep leads under the keeper edge with room for screw heads. The white
+plug can project below the board. Check the actual leads and plug before
+latching. Choose 30 mm if unsure. Tall straight jumpers may exceed both.
+Use PETG for the upright base, 4 walls, 20% infill. Inspect the bridge
+over USB and remove strings at the clips. Keep supports away from slots.
+
+3   Choose ONE lid workflow
+Summit-A1.3mf is an unsliced Bambu Studio project with a sample A1
+0.4 mm nozzle, 0.20 mm layers, generic PLA, four colors. Select your
+own machine, bed and filaments. Check tower clearance, flush volumes
+and the slice before printing. This sample estimates 9 h 45 min and
+172 g total including color changes. The LCD numeral is illustrative.
+For another slicer, select all four Color STLs together, import as ONE
+multipart object with the original coordinates and assign each color.
+Do not center each STL separately or drop the pieces individually.
+1 Meadow = pine green, 2 Slate = gray, 3 Ochre = gold, 4 Snow = ivory.
+Or print Summit - single material.stl alone and paint the terrain.
+Print flat side down. Inspect the mine lintel bridge and tree overhangs.
+Keep paint off the four catch ledges and the LCD support surface.
+
+4   Fit
+Test the empty shell first. Align USB with the high mountain at the rear.
+Tap the LCD pilots M2 carefully from underneath. Holes are 5.6 deep,
+so use a bottoming tap and control depth. Refit the keeper, controller
+and contacts as before. Test with power off, lifting the lid after a
+trial fit to check for pinched wires. Press near each slot to engage.
+Remove from the dock before releasing the clips. Ease one clip outward
+just enough to clear the ledge and lift that edge slightly. Repeat.
+Use a plastic pick if necessary. Keep the lid close until unplugged.
+The digital checks cover relaxed geometry, not printed flex life, wire
+routing or spring pressure. Print and test a prototype before a batch.

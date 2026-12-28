@@ -1,0 +1,35 @@
+V6.1   |   Replacement mounts for the V6 lid and base
+Print these two parts only, flat as supplied, 100% scale. PETG, 0.16-0.20 mm
+layers, 3 walls. Avoid brim inside slots. Remove first-layer flare and strings.
+Dry-fit unpowered, away from the dock. No need to modify the PCBs.
+
+LCD keeper   |   3 existing M2 x 14 screws
+With the ring flat on the table and its tall walls up, put the single
+screw ear at the top and the open gap at the bottom. Lower the display
+screen-up into the ring. White wire plug goes in the wide bottom opening.
+The opposite 15 mm tab fits above the shallow bridge at the single ear.
+The 39.5 mm circular pocket allows 1 mm radial play before centering.
+Check the four metal fittings, flex and plug clear the support ledges.
+The display must sit level without pressure. If it rocks, stop.
+For assembly, lay the lid upside down on soft supports. Place the screen
+face down in the viewing opening with its cable toward the front flat,
+away from USB. Lower the ring over it, tall wall toward the lid. Center
+the image area and start all three screws by hand. The nominal captured
+depth is 7.2 mm. Do not pull it into place with screws or load the glass.
+
+ESP32   |   2 existing M2 x 6 screws
+Test outside the base first. Hold the board with pins up as in your photo.
+Slide the USB end under the two short corner lips at a shallow angle.
+Keep both header rows over the long through slots. Ease the single center
+tongue outward and lower the antenna end onto the four pads. Release.
+Check the latch catches the PCB edge and all four pads rest on bare board.
+If an underside component touches a pad, stop. Do not bend the board.
+The USB socket faces the rear window. Mount the cradle and test the plug
+with the dock disconnected. Check lid clearance with your leads attached.
+
+Model inputs   |   mm
+LCD 37.5 round, 40 overall, 15 tab width, 7 thick. ESP32 18 x 22.5.
+Assumed centered protrusion opposite cable, 1.6 ESP PCB, 15.24 header
+row spacing, 2.54 pitch, 9 x 6 x 3.4 underside USB socket. Hardware heights,
+metal fittings, wire bends and plug overmold require physical verification.
+If anything catches, photograph that edge side-on before changing the scale.
