@@ -4,3 +4,4 @@
 *.png binary
 *.3mf binary
 *.zip binary
+.githooks/* text eol=lf

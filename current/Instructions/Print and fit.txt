@@ -1,0 +1,91 @@
+ALPINE MINE    /    V8.1     •     20 mm shell and shared playing spaces
+
+Use the new base AND the new lid. The V7 lid and V8 base have different catches.
+The dock, both V8 boards, their wiring, receiver clamps, 6 × 2 magnets, LCD
+keeper and ESP32 cradle stay the same. The reference dock uses 6.00 mm bores.
+If your dock gauge indicated another bore, keep the matching V8 dock.
+Use no pogo pins. All measurements are in mm. All sizes are nominal.
+The design has been checked in CAD and the four-color lid sliced in Bambu
+Studio. Physical fit, wire bends and the life of the clips need a print test.
+
+FIRST PRINT   /   100% scale
+Print the small fit tests before the full base or lid. Use a 0.4 nozzle,
+0.16–0.20 layers, 4 walls. Keep the files in their supplied orientations.
+Do not enable supports in the latch sockets. Inspect the slot bridge.
+1. Print Base edge sample, Lid edge sample and a standard Side clip. Seat
+   the lid strip on the base strip, lining up their side cutouts. The base
+   slides around if unrestrained, so hold them together as you fit the clip.
+2. Print clips on their broad C-shaped side in PETG, 100% infill. The slicer
+   should show an 8 mm height. Use three or four spare clips for a batch.
+   Slide the longer lower jaw into the wall and the short one into the lid.
+   The spine should sit just inside the side face. Check that the detent
+   engages and the lid stays down. Free it with a plastic pick at the lower
+   relief. Push outward, never lever the road ledge. Test ten cycles.
+   If too tight try Light. If loose try Firm. They vary the detent height,
+   so do not rescale the model. Reject split, loose or whitened clips.
+3. Print a second pair of edge samples to test the road. Bring the edges
+   together, aligning their centers, with the flat outside faces touching.
+   The half-notches form one 42.2 × 7.4 seat, 1.2 deep. The paving strip is
+   40.8 × 6.4 × 4.4. Check that it lifts easily without snagging the clips.
+4. Arrange three junction samples tip-to-tip 120 degrees apart around one
+   center. A circular rim surrounds the same 16.4 base on either marker.
+   The seat is 18.0 across. Check both buildings and free removal.
+
+FULL PRINT
+• One Base 20mm. Use D600 (6.00 mm bore confirmed for this build) with
+  the reference V8 dock.
+  Use PETG, 4 walls, 20% infill, floor down. Inspect the bridges over USB
+  and the four lower clip slots. Clear any strings and first-layer flare.
+• One matching lid. Pick ONE workflow. The 3MF uses a sample A1 profile.
+  Verify printer, filaments and purge tower before slicing. Alternatively,
+  load all four Color STLs together as ONE multipart object, keeping their
+  coordinates. Use Meadow green, Slate gray, Ochre gold, Snow ivory. Or use
+  the single-material lid STL. Peaks up, flat face on bed. Check the 7.4 mm
+  pocket bridges and remove any support before fitting the electronics.
+• Four matching clips. Print separate roads, lodges and tower halls in each
+  player's color. Keep flat bottoms down. The miniature roofs are integral.
+
+ASSEMBLY   /   See Exploded.png and V8 wiring.pdf
+1. Power off and remove the tile from its dock. Dry-fit the empty shell
+   and all clips before installing electronics. The USB window goes at
+   the back beneath the mountain. Remove clips and open the lid.
+2. Refit the V8 magnets in matched polarity, six per half. Seat the
+   retaining plugs taper-first. Stop if any can escape. Keep loose magnets
+   and small pieces away from children and pets.
+3. Install the 48 mm receiver from inside, pads down and header left with
+   USB at the rear. Fit the two toes down and inward with M2 × 5 screws.
+   The rear receiver clamp axis moved five degrees for cradle clearance.
+4. Fit the V6.1 cradle with two M2 × 6 screws and socket toward the rear.
+   Posts are now 5.4 tall. Check USB cable access off the dock. The plug
+   slot is 19 wide and starts 5.9 above the outside bottom. Use the same
+   5 V and GND pin mapping as V8. Do not power from USB and dock together.
+5. Fit the display face down in the upside-down lid. Point its white plug
+   toward the front. Seat the V6.1 keeper and use three M2 × 14 screws.
+   Check the flex and glass. Tap existing M2 pilots carefully with a depth
+   stop. Limit pilot tapping to 4 mm in the base and 5 mm in the lid.
+6. Two recesses, each 7.4 wide × 25 long × 12 deep, are centered above
+   the two header rows. Maximum modeled jumper envelope per row is 5.6
+   wide × 22 long to a height of 31 from the outside base bottom. Leave
+   slack and route wires sideways below the lid or within the recesses.
+   Verify your jumper housings and bends. If the lid rocks, stop and reroute.
+7. Align the lid, press it level and insert four clips from OUTSIDE before
+   seating this tile beside others. Remove the tile from the layout before
+   removing clips. Always lift by the base. The top face sits 23 above
+   the shell bottom or 27 above the table with the V8 dock installed.
+   Measure roughly 60.6 to the summit on its dock. The 20 mm dimension
+   describes the base alone, not the entire mountain.
+
+BOARD EDGES
+Each compatible lid provides six half-road seats and six 120-degree sectors.
+Roads span two tiles. The lodge and tower share a spot formed by three.
+Replace one marker with the other. A single unsupported sector is incomplete.
+Mix only tiles with matching 27 mm playing surfaces and aligned edge seats.
+
+Optional freestanding Shore strips fill exposed edges. Print one per exposed
+edge directly on the table, cable arch down and notches up. Stand outside the
+layout and look inward at the edge. Count land tiles touching the LEFT endpoint,
+then the RIGHT endpoint. Use that filename. For example, Shore 1-2 has one
+tile at left and two at right. One isolated hex uses six Shore 1-1 strips.
+Slide the straight notched edge against the docked tile. Butt matching end
+miters together. The strips do not lock into the tile. Keep the leads clear
+inside the arches. The blue border in Assembled.png illustrates this option.

@@ -2,6 +2,8 @@
 
 A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-contact powered dock.
 
+**[Current build folder](current/)** · [3D print files](current/3DPrint/) · [PCB orders](current/PCB/) · [Instructions](current/Instructions/) · [Firmware](current/Firmware/)
+
 **[Open the V8.1 illustrated assembly guide](OreTileV8_1/Ore-Tile-V8.1-Guide.pdf)** · [Parts list](OreTileV8_1/Parts%20list.csv) · [Exploded view](OreTileV8_1/Exploded.png)
 
 ![V8.1 with shared playing spaces and optional shore](OreTileV8_1/Assembled.png)
