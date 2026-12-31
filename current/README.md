@@ -11,6 +11,10 @@ Start with the [illustrated assembly guide](Instructions/Ore-Tile-V8.1-Guide.pdf
 3. Choose one [Summit lid](3DPrint/Lid). Use the A1 project after checking printer settings, the single-material STL, or the four Color meshes imported together as one multipart object.
 4. Print [roads, settlements, cities and optional shore strips](3DPrint/Playing%20pieces) as needed. See page 11 of the guide for shared seats and shore orientation.
 
+### Reinforced trees
+
+The updated lid has broad, tapered green trees. Try the [three-tree sample](3DPrint/Tests/Fir%20strength%20sample.stl) before printing the lid. Use all four updated meshes together for multicolor. To keep an earlier print, use the [standalone repair trees](3DPrint/Lid/Repairs/) and follow the repair steps in [Print and fit](Instructions/Print%20and%20fit.txt).
+
 ## Order and wire the boards
 
 Read [ORDER.txt](PCB/ORDER.txt). Submit the [dock](PCB/Dock) and [tile receiver](PCB/Tile) as separate jobs. Each includes its own Gerber ZIP, BOM, CPL, assembly list and placement drawing. Use **1.00 mm** for the dock and **1.60 mm** for the round receiver.

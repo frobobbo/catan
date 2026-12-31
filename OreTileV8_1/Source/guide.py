@@ -116,7 +116,7 @@ grid('Choose the matching print files','Print plan     /     0.4 mm nozzle     â
 ('04    One Summit 8.1 lid','For a single colour use the single-material STL. For the A1 project, check printer, filaments and purge tower before slicing. Print peaks up with the flat face on the bed. Inspect both 7.4 mm pocket bridges.'),
 ('05    Alternative colour workflow','Load all four Color STLs together as one multipart object. Preserve their coordinates. Assign Meadow green, Slate grey, Ochre gold and Snow ivory. Slice once and check that the bodies stay aligned.'),
 ('06    Four matched side clips','Print the broad C-shaped face flat on the bed in PETG at 100% infill. Check for an 8 mm sliced height. Print a few spares. Dry-fit all four with the empty shell before installing the electronics.')],
-'The V7 lid, integral tabs, repair feet, 25 and 30 mm shells and earlier pogo-pin hardware do not fit this assembly. Keep the V8 dock, both boards and their wiring.')
+'Reinforced trees: print the Fir strength sample with four walls. To repair a broken tree, level the stump, dry-fit a Fir repair piece and bond it to the flat spot with a compatible adhesive.')
 
 grid('Fit the magnets and both boards','Power off     /     USB disconnected',[
 ('01    Match six pairs','Mark the two attracting faces of each pair. Insert marked faces toward the 0.6 mm skins from inside the tile and underneath the dock. Keep all six dock poles oriented alike. Check attraction in every rotation before plugging.'),

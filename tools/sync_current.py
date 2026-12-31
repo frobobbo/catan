@@ -37,6 +37,8 @@ def destination(src):
     if name.endswith(".stl") and rel.startswith(("STL/", "Reference/")):
         if name.startswith(("Shore ", "Settlement ", "Road ", "City ")):
             group = "Playing pieces"
+        elif name.startswith("Fir repair"):
+            group = "Lid/Repairs"
         elif name.startswith("Summit "):
             group = "Lid"
         elif "sample" in name or "gauge" in name or name.startswith(("Side clip - firm", "Side clip - light")):

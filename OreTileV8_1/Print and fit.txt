@@ -31,6 +31,21 @@ Do not enable supports in the latch sockets. Inspect the slot bridge.
    center. A circular rim surrounds the same 16.4 base on either marker.
    The seat is 18.0 across. Check both buildings and free removal.
 
+REINFORCED TREES
+The revised Summit has 14 broad-based firs with tapered tiers and thicker
+tips. They share the Meadow filament with the ground. Use all four updated
+colour files together. Do not mix parts from the older lid. Try the Fir
+strength sample first, upright with four walls, no supports, 0.20 mm layers.
+Let it cool before testing. Use four walls for the full lid as well.
+
+To salvage an earlier lid, print a separate Fir repair part upright in
+green. Small, medium and large are 9.7, 13.3 and 18.7 mm tall. Remove
+electronics and level the broken stump. Dry-fit the flat foot, checking
+the road and building seats. Choose a smaller size if needed. Bond with
+a small amount of adhesive compatible with the two plastics, then allow
+it to cure fully before refitting electronics. Skip repairs on steep slopes
+without a flat seat. These loose trees are optional for repairs only.
+
 FULL PRINT
 • One Base 20mm. Use D600 (6.00 mm bore confirmed for this build) with
   the reference V8 dock.

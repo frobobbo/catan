@@ -228,11 +228,27 @@ for sign in [-1,1]:
         if last is not None: stone+=M.batch_hull([last,p])
         last=p
 # trees graded by height, gold ore and a fine perimeter stripe
+# Broad one-colour feet replace the separate 2.36 mm grey stems.
+# A continuous profile avoids unsupported shelves between the boughs.
+def fir(h):
+    H=2.5+.90*h
+    r=3.55+.135*(h-8)
+    profile=[(0,0),(.84*r,0),(r,.12*H),(.68*r,.33*H),
+             (.88*r,.43*H),(.54*r,.61*H),(.74*r,.71*H),(.8,H),(0,H)]
+    for (r0,z0),(r1,z1) in zip(profile[1:-2],profile[2:-1]):
+        assert r1-r0 <= .85*(z1-z0)
+    return CrossSection([np.array(profile)]).revolve(quality=12)
+
 pine=M()
-for x,y,h in [(-46,2,16),(-44,-7,11),(-40,15,18),(-38,-19,10),(45,7,13),(39,19,17),(34,29,12),(47,-4,10),(-26,38,11),(-19,43,14),(19,42,12),(-8,-41,9),(1,-46,12),(10,-46,8)]:
-    stone+=cyl(x,y,2.8,1.18,3.6,8)
-    for k in range(3):
-        pine+=M.cylinder(h*.46,h*(.26-.043*k),.35,quality=9).translate((x,y,5.5+h*.22*k))
+trees=[(-46,2,16),(-44,-7,11),(-40,15,18),(-38,-19,10),(45,7,13),(39,19,17),(34,29,12),(46.2,-4,10),(-26,38,11),(-19,42,14),(19,42,12),(-8,-41,9),(1,-44.8,12),(10,-45.4,8)]
+for x,y,h in trees:
+    pine+=fir(h).translate((x,y,3))
+for size,h in [('small',8),('medium',12),('large',18)]:
+    save('Fir repair - '+size,fir(h))
+test=block(0,0,0,34,13,1.6)
+for x,h in [(-11,8),(-1,12),(10,18)]:
+    test+=fir(h).translate((x,0,1.6))
+save('Fir strength sample',test)
 for x,y,h in [(38,-12,10),(41,-10,7),(35,-16,6),(31,-29,6),(26,-33,4),(-23,4,9),(-20,7,12),(-42,-11,6)]:
     timber+=cyl(x,y,2.85,2.25,h,5)+M.cylinder(2.6,2.25,.45,quality=5).translate((x,y,2.85+h))
 timber+=up(hexagon(50.7,.74)-hexagon(49.5,1),2.87)

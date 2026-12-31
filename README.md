@@ -10,6 +10,8 @@ A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-cont
 
 ## Build one V8.1 prototype
 
+The latest Summit lid includes reinforced trees. Try the [tree test strip](current/3DPrint/Tests/Fir%20strength%20sample.stl) or use [individual repair trees](current/3DPrint/Lid/Repairs/) to salvage an older print.
+
 **Confirmed magnet bore for this build — 6.00 mm (D600).** Pair the [20 mm D600 base](OreTileV8_1/STL/Base%2020mm%20-%20D600.stl) with the [reference dock](OreTileV8_1/Reference/Dock%20-%204mm%20seat.stl) for 6 × 2 mm discs. Check the retaining plugs separately.
 
 1. [Print the fit tests](Downloads/V8.1-fit-tests.zip) and follow the [fit instructions](OreTileV8_1/Print%20and%20fit.txt). Verify the clips, magnet retention, road and building seats before printing a batch.
