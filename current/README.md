@@ -11,7 +11,7 @@ Start with the [illustrated assembly guide](Instructions/Ore-Tile-V8.1-Guide.pdf
 ## Print one tile and dock
 
 1. Read [Print and fit](Instructions/Print%20and%20fit.txt). Start with the [test pieces](3DPrint/Tests). The confirmed magnet bore is **6.00 mm (D600)** for 6 × 2 mm discs. The two optional plug sizes change retainer fit only.
-2. From [Tile and dock](3DPrint/Hardware), print one 20 mm base, one 4 mm seat dock, one controller cradle, one LCD keeper, two receiver clamps, twelve plugs and four standard side clips. Use Light or Firm in Tests only if needed. The V6.1 mounts and V8 dock still fit V8.1.
+2. From [Tile and dock](3DPrint/Hardware), print one 20 mm base, one 4 mm seat dock, one controller cradle, one LCD keeper, two receiver clamps, twelve plugs and four standard side clips. Use Light or Firm in Tests only if needed. Keep the V6.1 ESP32 cradle. Use the [6.2 mm four-seat keeper](3DPrint/Hardware/LCD%20-%206.2%20mm%20pocket.stl) for every LCD lid. Page 8 shows how the four pads line up with the brass fittings. Only the three outer ears take screws. Skip this hardware for Desert.
 3. Choose one [Summit lid](3DPrint/Lid). Use the X2D project with Slate on the right spool and Meadow, Ochre and Snow on the left AMS, the single-material STL, or the four Color meshes imported together as one multipart object.
 4. Print [roads, settlements, cities and optional shore strips](3DPrint/Playing%20pieces) as needed. See page 11 of the guide for shared seats and shore orientation.
 

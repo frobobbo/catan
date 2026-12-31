@@ -26,7 +26,7 @@ Bambu Studio reference estimates include filament changes. Actual usage depends 
 
 ## Assembly
 
-Use the 20 mm D600 base and four replaceable clips. For Forest, Fields, Pasture and Clay Hills, put the building over the controller at the USB end. Reuse the Summit LCD hardware with the white plug facing the opposite edge. Follow the V8.1 guide for the controller, keeper and power tests. Check that the mounting ears sit flat and that no wires are pinched. The arm of the mill is fixed to the wall. The trees use the reinforced Summit profile.
+Use the 20 mm D600 base and four replaceable clips. For Forest, Fields, Pasture and Clay Hills, put the building over the controller at the USB end. All five electronic lids including Summit use one LCD - 6.2 mm pocket.stl. The combined ZIP includes this shared keeper under Hardware. Aim the white plug away from USB. Align the four inspection holes with the brass fittings. Only the three outer ears take M2 × 14 screws. See page 8 of the guide. Follow the V8.1 guide for the controller, keeper and power tests. Check that the mounting ears sit flat and that no wires are pinched. The arm of the mill is fixed to the wall. The trees use the reinforced Summit profile.
 
 Desert has a solid top. Use an empty shell with clips. Omit the LCD, controller, receiver and wiring. Use an unpowered dock for the correct playing height. The fixed stairs face the front. No new electronics or firmware are included. The existing TileSix sketch is a display test only.
 

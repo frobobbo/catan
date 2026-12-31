@@ -74,7 +74,10 @@ for y in (31,38,44):esp.append((block(0,y,12.6,8,2.4,.1),stone))
 cran=[(pieces[3],orange)]+[(ss(x,39.5,7.4,6),metal) for x in [-14,14]]
 receiver=modeltile()[2:10]
 for a in (55,240):receiver.append((spin(ss(27.25,0,6.6,5),a),metal))
-lcd=[(cyl(8,-10,12.9,18.75,1.6,120)+block(8,7.5,12.9,15,7.5,1.6),green),(cyl(8,-10,14.5,17.5,5.4,140),dark),(block(8,-26,8,18,6,5),metal),(up(num,20),gold)]
+lcd=[(cyl(8,-10,16.1,18.75,1.6,120)+block(8,7.5,16.1,15,8.3,1.6),green),(cyl(8,-10,17.7,17.5,2.25,140),dark),(block(8,-21,11,18,6,5.1),metal),(up(num,20),gold)]
+for x in [-13.45,13.45]:
+ for y in [-9.4,9.4]:
+    lcd.append((cyl(8+x,-10+y,14,1.75,2.1)-cyl(8+x,-10+y,13,.8,4),gold))
 keepergroup=[(pieces[2],orange)]
 for a in [-25,90,205]:
  keepergroup.append((ss(0,0,0,14).rotate((180,0,0)).translate((8+23*math.cos(math.radians(a)),-10+23*math.sin(math.radians(a)),10.6)),metal))
@@ -104,7 +107,7 @@ view(cut,(1125,1433,790,410),9.2,(0,-33,0),-.1,.91)
 d=ImageDraw.Draw(out)
 label(55,27,'ALPINE MINE    /    V8.1',43,True);label(720,37,'20 mm tile    •    Assembly order and fit details',32)
 d.line((48,120,1910,120),'#c1cfcf',2)
-for y,t in [(335,'Summit lid'),(564,'Round LCD'),(745,'LCD keeper'),(829,'ESP32-C3'),(978,'Cradle'),(1155,'Receiver'),(1250,'Magnets'),(1452,'Base + clips'),(1664,'Dock PCB'),(1802,'V8 dock')]:
+for y,t in [(335,'Summit lid'),(564,'Round LCD'),(745,'6.2 mm keeper'),(829,'ESP32-C3'),(978,'Cradle'),(1155,'Receiver'),(1250,'Magnets'),(1452,'Base + clips'),(1664,'Dock PCB'),(1802,'V8 dock')]:
  label(885,y,t,24,True)
 for y,t,a,b in [(148,'01    Shared junction','Three rims form one seat. Swap the lodge for the tower.','The paving sits across the seam between two lids.'),(757,'02    Replaceable clip','Slide the long jaw into the wall with the short jaw above.','The clip sits below the playing surface.'),(1368,'03    Under the ridge','The two pockets clear the header rows and jumper ends.','Fit the keeper over the LCD before closing the shell.')]:
  label(1125,y,t,32,True);label(1125,y+505,a,24);label(1125,y+540,b,24)

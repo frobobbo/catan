@@ -112,7 +112,7 @@ grid('Print the small tests first','Calibration     /     100% scale',[
 grid('Choose the matching print files','Print plan     /     0.4 mm nozzle     •     0.16–0.20 mm layers',[
 ('01    One 20 mm base','Use Base 20mm - D600.stl in OreTileV8_1/STL for the confirmed 6.00 mm bore. Print floor down in PETG with four walls and 20% infill. Clear first-layer flare, strings, the USB bridge and all four clip slots.'),
 ('02    One V8 powered dock','Use the reference 4 mm seat for D600. Check that all six magnets sit behind intact skins. Print rim up. Inspect the six well bridges. Use 0.10 mm or adaptive layers at the 1.1 mm floor and fine plug lips.'),
-('03    Clamps, plugs and mounts','Print two receiver clamps flat side down and twelve matching plugs. Reuse or print one V6.1 cradle and one keeper in PETG, flat as supplied with three walls. Clear the slots.'),
+('03    Clamps, plugs and mounts','Print two receiver clamps flat side down and twelve matching plugs. Reuse the V6.1 cradle. Print one 6.2 mm LCD keeper in PETG, flat as supplied, at 100% scale with 0.20 mm layers, four walls and no supports.'),
 ('04    One Summit 8.1 lid','Print peaks up. For X2D use Slate on the right spool. Load Meadow, Ochre and Snow on the left AMS. Verify both 0.4 mm nozzles and check the 7.4 mm bridges. For one colour, use the single-material STL.'),
 ('05    Alternative colour workflow','Load all four Color STLs together as one multipart object. Preserve their coordinates. Assign Meadow green, Slate grey, Ochre gold and Snow ivory. Slice once and check that the bodies stay aligned.'),
 ('06    Four matched side clips','Print the broad C-shaped face flat on the bed in PETG at 100% infill. Check for an 8 mm sliced height. Print a few spares. Dry-fit all four with the empty shell before installing the electronics.')],
@@ -133,11 +133,15 @@ detail('Seat the ESP32-C3 SuperMini','Controller     /     V6.1 cradle     •  
 ('03    Fit the lower posts','Mount the cradle on the 5.4 mm posts with USB at the rear. Start both screws by hand. Check cable access off the dock. The 19 mm opening begins 5.9 mm above the outside bottom.')],
 'Stop if the controller bends. Check receiver polarity before connecting the 5V and GND leads. See pages 10 and 12. Leave USB unplugged during dock tests.')
 
-detail('Centre the round LCD','Display     /     V6.1 keeper     •     three M2 × 14','LCD',[
-('01    Test the keeper upright','Place the single ear at the top and the wide gap below. Test screen up. The white plug sits in the gap and the opposite tab above the shallow bridge. Check all four fittings and the flex cable.'),
-('02    Turn the lid upside down','Rest the mountain on soft supports. Place the display face down in the opening. Aim the white plug toward the front flat, away from USB. Lower the keeper with its tall wall toward the lid.'),
-('03    Secure without pressure','Limit M2 pilot tapping to 5 mm in the lid. Centre the image area, then start all three screws by hand. Tighten evenly and lightly. Stop if the board rocks or the keeper loads the glass.')],
-'The illustration shows the upright bench test. In the inverted lid the display goes in first. Keep the flex and plug clear of the support ledges.')
+start('Fit the 6.2 mm LCD keeper','Display     /     Four seats     •     three M2 × 14 screws')
+box(0,77,840,303,paper)
+pic(root/'LCD-closeup.png',18,82,804,292,(0,176,1720,823))
+for i,(a,b) in enumerate([
+    ('01    Seat the display','Support the inverted lid. Centre the screen face down with the white plug away from USB. Lower the keeper with its open end around the plug.'),
+    ('02    Align the four pads','The orange pads are integral. Look through the four inner holes to check alignment with the brass fittings. Leave these holes empty. Clear the flex cable.'),
+    ('03    Fasten the outer ears','All three ears must sit flat first. Limit pilot tapping to 5 mm. Start three M2 × 14 screws by hand and snug evenly. Stop if the board rocks or the glass is under pressure.')]):
+    section(28+i*264,411,245,a,b,575)
+end('Use one keeper for Summit, Forest, Fields, Pasture or Clay Hills. The 6.2 mm pocket allows 0.2 mm nominal clearance over the measured 6.0 mm fittings. Desert needs no display or keeper.')
 
 def inset(title,tag,figures,items,note):
     start(title,tag)

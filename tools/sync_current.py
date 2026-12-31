@@ -28,7 +28,7 @@ def destination(src):
         return "PCB/" + src.split("/Boards/", 1)[1]
     if src.startswith(dock + "/STL/") and name.startswith(("Dock fit", "Receiver fit", "Optional plug")):
         return "3DPrint/Tests/" + name
-    if src.startswith("OreTileV6_1/") and name.endswith("-closeup.png"):
+    if src == "OreTileV6_1/ESP32-closeup.png":
         return "Instructions/" + name
     if not src.startswith(tile + "/"):
         return

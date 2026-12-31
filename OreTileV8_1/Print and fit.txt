@@ -1,9 +1,13 @@
 ALPINE MINE    /    V8.1     •     20 mm shell and shared playing spaces
 
 Use the new base AND the new lid. The V7 lid and V8 base have different catches.
-The dock, both V8 boards, their wiring, receiver clamps, 6 × 2 magnets, LCD
-keeper and ESP32 cradle stay the same. The reference dock uses 6.00 mm bores.
-If your dock gauge indicated another bore, keep the matching V8 dock.
+Keep the V8 dock, both boards, receiver clamps, 6 × 2 magnets and ESP32
+cradle. The matching D600 base and dock use 6.00 mm magnet bores.
+Use one LCD - 6.2 mm pocket.stl for Summit, Forest, Fields, Pasture or
+Clay Hills. Desert uses an empty shell without the display or keeper.
+Print the keeper flat as supplied in PETG, 0.20 mm layers, four walls,
+100% scale and no supports. The orange pads in LCD-closeup.png are
+part of the same print. Keep the existing lid and three M2 × 14 screws.
 Use no pogo pins. All measurements are in mm. All sizes are nominal.
 The design has been checked in CAD and the four-color lid sliced in Bambu
 Studio. Physical fit, wire bends and the life of the clips need a print test.
@@ -77,7 +81,12 @@ ASSEMBLY   /   See Exploded.png and Reference/V8 wiring.pdf
    slot is 19 wide and starts 5.9 above the outside bottom. Use the same
    5 V and GND pin mapping as V8. Do not power from USB and dock together.
 5. Fit the display face down in the upside-down lid. Point its white plug
-   toward the front. Seat the V6.1 keeper and use three M2 × 14 screws.
+   toward the front, away from USB. Lower the 6.2 mm keeper with the gap
+   around the plug. Check the four brass fittings through the four small
+   inspection holes. Keep these holes empty. The measured 6.0 mm module
+   height leaves 0.2 mm nominal clearance. All three ears must rest flat.
+   Start three M2 × 14 screws in the outer ears by hand. Snug evenly.
+   Stop if the board rocks or the keeper puts pressure on the glass.
    Check the flex and glass. Tap existing M2 pilots carefully with a depth
    stop. Limit pilot tapping to 4 mm in the base and 5 mm in the lid.
 6. Two recesses, each 7.4 wide × 25 long × 12 deep, are centered above

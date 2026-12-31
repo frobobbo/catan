@@ -25,6 +25,8 @@ with zipfile.ZipFile(out,'w',8) as pack:
                 assert len(m.findall('.//{*}triangle'))==struct.unpack_from('<I',f.read_bytes(),80)[0]
                 pack.write(f,name+'/Color/'+f.name)
             print(name,labels)
+    pack.write(ore/'Reference/LCD - 6.2 mm pocket.stl','Hardware/LCD - 6.2 mm pocket.stl')
+    pack.write(ore/'LCD-closeup.png','Hardware/LCD-closeup.png')
     pack.write(ore/'Ore-Tile-V8.1-Guide.pdf','Assembly guide.pdf')
 with zipfile.ZipFile(out) as z:
-    assert len(z.namelist())==39 and z.testzip() is None
+    assert len(z.namelist())==41 and z.testzip() is None

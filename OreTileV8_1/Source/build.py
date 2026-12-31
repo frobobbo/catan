@@ -280,11 +280,19 @@ dock=dockshell()
 clamp=read_mesh('Receiver clamp - print 2')
 assert (dock-read_mesh('Dock - 4mm seat')).volume()<.005
 tray=read_mesh('Controller cradle V6.1')
-keeper=read_mesh('LCD keeper V6.1')
+keeper=read_mesh('LCD - 6.2 mm pocket')
+def display(h):
+    # Installed, 6.0 mm face-to-fitting height. Component depths are nominal.
+    module=cyl(8,-10,h-3.9,18.75,3.9)+block(8,7.5,h-3.9,15,8.3,3.9)
+    module+=block(8,-26,h-12,21,11,8.2)
+    for sx in [-1,1]:
+        for sy in [-1,1]:
+            module+=cyl(8+sx*13.45,-10+sy*9.4,h-6,1.75,2.2)
+    return module
 def mounted(h):
     tile=buildbase(h)
     return [tile,up(full,h),keeper.translate((8,-10,h-9.4)),up(tray,5.4),
-      (cyl(8,-10,h-7.1,18.75,7)+block(8,7.5,h-7.1,15,7.5,7)+block(8,-26,h-12,21,11,5)),
+      display(h),
       block(0,36.85,11.0,18,22.5,1.6)+block(0,46,7.6,9,6,3.4)+block(7.62,36.85,4.8,2.54,20.32,16)+block(-7.62,36.85,4.8,2.54,20.32,16),
       cyl(0,0,.6,24,1.6,192),block(-16,0,2.2,23,6,3.6)]+[spin(clamp.rotate((180,0,0)).translate((27.25,0,6.6)),a) for a in (55,240)]
 pcb=block(0,0,1.1,24,74,1)
