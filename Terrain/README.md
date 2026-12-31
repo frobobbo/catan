@@ -7,19 +7,20 @@ Each folder offers three ways to print the same lid. Choose one. The Summit in t
 ## Print one first
 
 1. For one filament open the single-material STL. For a color print open the 3MF as a project or import all four STLs from Color together as one multipart object. Keep their shared origin.
-2. Select your own printer and filament profiles. On a dual-nozzle machine remap the four colors to the connected feeders and check the purge tower before reslicing. The supplied 3MF uses the A1 profile and has no dedicated right-nozzle assignment.
+2. Use the Bambu Lab X2D profile with two standard 0.4 mm nozzles. Match the three AMS colors to the left and load the single right spool shown below. Confirm spool and plate selections and recalculate flushing volumes for your actual colors before reslicing. The projects use Generic PLA and textured PEI.
 3. Use 100% scale, flat side down, 0.4 mm nozzle, 0.20 mm layers, four walls and 20% infill. The reference slices use PLA. Inspect the clip bridges and the two 7.4 mm header tunnels on the electronic lids. Keep supports out of sockets, screw holes and tunnels.
 4. Let the part cool. Handle it by the edges. Dry-fit the four side clips, a road and a building before printing duplicates. Check the fit of the screen and header wires before closing a powered tile.
 
-## Color order and estimated usage per lid
+## Nozzle assignments and estimates per lid
 
-| Lid | Slots 1 / 2 / 3 / 4 | A1 time | Total PLA |
-|---|---|---:|---:|
-| Forest | Moss / Pine / Bark / Honey | 8h 22m 6s | 149 g |
-| Fields | Grass / Wheat / Cedar / Flour | 11h 9m 43s | 200 g |
-| Pasture | Fern / Brook / Charcoal / Fleece | 9h 38m 12s | 170 g |
-| Clay Hills | Ochre / Clay / Basalt / Limestone | 7h 51m 33s | 146 g |
-| Desert | Sand / Dune / Lapis / Ivory | 7h 32m 51s | 139 g |
+| Lid | Left AMS colors | Right spool | X2D time | Total PLA |
+|---|---|---|---:|---:|
+| Summit 8.1 | Meadow / Ochre / Snow | Slate | 7h 29m 21s | 132 g |
+| Clay Hills | Ochre / Basalt / Limestone | Clay | 5h 42m 21s | 114 g |
+| Desert | Sand / Lapis / Ivory | Dune | 5h 17m 13s | 112 g |
+| Fields | Grass / Wheat / Flour | Cedar | 7h 20m 5s | 155 g |
+| Forest | Moss / Bark / Honey | Pine | 6h 23m 56s | 118 g |
+| Pasture | Fern / Brook / Fleece | Charcoal | 6h 49m 32s | 138 g |
 
 Bambu Studio reference estimates include filament changes. Actual usage depends on machine, nozzle mapping and flushing settings. All five projects passed local slicing. None has a physical print test yet.
 

@@ -51,7 +51,9 @@ FULL PRINT
   the reference V8 dock.
   Use PETG, 4 walls, 20% infill, floor down. Inspect the bridges over USB
   and the four lower clip slots. Clear any strings and first-layer flare.
-• One matching lid. Pick ONE workflow. The 3MF uses a sample A1 profile.
+• One matching lid. Pick ONE workflow. The X2D project uses two
+  0.4 mm nozzles. Slate goes on the right spool. Map Meadow, Ochre and
+  Snow to your left AMS. Check purge volumes for the actual PLA colours.
   Verify printer, filaments and purge tower before slicing. Alternatively,
   load all four Color STLs together as ONE multipart object, keeping their
   coordinates. Use Meadow green, Slate gray, Ochre gold, Snow ivory. Or use
@@ -109,5 +111,5 @@ SOURCE   /   optional
 Source/build.py uses Python, NumPy and manifold3d 4; run from the extracted
 project with the Reference and Color folders present. It regenerates meshes.
 Source/views.py adds Pillow, SciPy, Numba and Segoe UI. Source/project.py uses
-the existing V7 A1 3MF as a profile template (set template path if needed).
+the supplied Summit X2D project as its profile template.
 The reference V8 parts and four-color project are included ready to slice.

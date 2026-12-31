@@ -168,15 +168,20 @@ def project(name,parts):
         m=obj.to_mesh()
         return '<mesh><vertices>'+''.join(f'<vertex x="{x}" y="{y}" z="{z}"/>' for x,y,z in m.vert_properties[:,:3])+'</vertices><triangles>'+''.join(f'<triangle v1="{a}" v2="{b}" v3="{c}"/>' for a,b,c in m.tri_verts)+'</triangles></mesh>'
     it=iter(parts)
-    with zipfile.ZipFile(next(ore.glob('*.3mf'))) as template,zipfile.ZipFile(folder/name/(name+' - four color A1.3mf'),'w',8) as out:
+    mapping_slots=['1','1','2','1'] if name in ('Fields','Pasture') else ['1','2','1','1']
+    with zipfile.ZipFile(next(ore.glob('*.3mf'))) as template,zipfile.ZipFile(folder/name/(name+' - four color X2D.3mf'),'w',8) as out:
         for f in template.namelist():
             data=template.read(f).decode()
             if f=='3D/3dmodel.model':data=re.sub('<mesh>.*?</mesh>',lambda m:mesh(next(it)),data,flags=re.S)
             if f=='Metadata/project_settings.config':
                 vals=json.loads(data)
                 vals['filament_colour']=['#'+s.split(':')[1] for s in swatches[name]]
+                vals['default_filament_colour']=vals['filament_multi_colour']=vals['filament_colour']
+                vals['filament_map']=mapping_slots
+                vals['filament_nozzle_map']=[str(int(i)-1) for i in mapping_slots]
                 data=json.dumps(vals,ensure_ascii=False)
             if f=='Metadata/model_settings.config':
+                data=data.replace('key="filament_maps" value="1 2 1 1"', 'key="filament_maps" value="'+' '.join(mapping_slots)+'"')
                 mapping=dict(zip(['Meadow','Slate','Ochre','Snow'],swatches[name]))
                 data=re.sub(r'value="(Meadow|Slate|Ochre|Snow)"',
                     lambda m:'value="'+mapping[m[1]].split(':')[0]+'"',data)
