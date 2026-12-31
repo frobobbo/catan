@@ -4,6 +4,10 @@ Start with the [illustrated assembly guide](Instructions/Ore-Tile-V8.1-Guide.pdf
 
 ![Assembled tile](Instructions/Assembled.png)
 
+## Additional terrain lids
+
+[Five alternate terrain lids](3DPrint/Terrain/) share this base. Forest, Fields, Pasture and Clay Hills use the existing round display. Desert uses an empty shell. The [terrain print guide](3DPrint/Terrain/README.md) includes filament order and sliced estimates.
+
 ## Print one tile and dock
 
 1. Read [Print and fit](Instructions/Print%20and%20fit.txt). Start with the [test pieces](3DPrint/Tests). The confirmed magnet bore is **6.00 mm (D600)** for 6 × 2 mm discs. The two optional plug sizes change retainer fit only.

@@ -17,6 +17,9 @@ def git(*args, data=None):
 
 def destination(src):
     name = Path(src).name
+    if src.startswith("Terrain/") and not src.startswith("Terrain/Source/"):
+        if Path(src).suffix in (".stl", ".3mf", ".png", ".md"):
+            return "3DPrint/" + src
     if src == "tools/current-readme.md":
         return "README.md"
     if src.startswith("TileSix/"):

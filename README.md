@@ -8,6 +8,10 @@ A 3D-printable terrain tile with an ESP32-C3 SuperMini, round LCD and a two-cont
 
 ![V8.1 with shared playing spaces and optional shore](OreTileV8_1/Assembled.png)
 
+## Ridge Country terrain
+
+[Preview and printing instructions](current/3DPrint/Terrain/) · [Download all six lids](Downloads/Ridge-Country.zip) · [Generators](Terrain/Source)
+
 ## Build one V8.1 prototype
 
 The latest Summit lid includes reinforced trees. Try the [tree test strip](current/3DPrint/Tests/Fir%20strength%20sample.stl) or use [individual repair trees](current/3DPrint/Lid/Repairs/) to salvage an older print.
