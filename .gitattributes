@@ -5,3 +5,5 @@
 *.3mf binary
 *.zip binary
 .githooks/* text eol=lf
+*.glb binary
+current/BoardView/Board.html binary

@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tidewater | Assembly</title>
+<style>body{margin:0;background:#f4f0e8;color:#173448;font:15px 'Segoe UI',sans-serif;height:100dvh;display:flex;flex-direction:column}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 3vw}strong{font-size:22px}button{cursor:pointer;font:inherit;font-weight:600;border:1px solid #c4d1d4;border-radius:20px;background:#fffdf8;color:inherit;padding:7px 14px}button:hover{background:#dff6ef}
+canvas{display:block;flex:1;width:100%;min-height:0;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}span{font-weight:600;color:#00634c}</style>
+<header><strong>Tidewater &nbsp; / &nbsp; Assembly</strong><div><button id="above">Overhead</button> <button id="home">Reset</button> <button id="less">−</button> <button id="more">+</button></div></header>
+<canvas aria-label="Rotatable view of the assembled 19-tile board"></canvas>
+<footer><div id="tip">Loading geometry…</div><span>Roll 6 &nbsp; • &nbsp; 2 displays lit</span></footer>
+<script>
+(async()=>{
+const $=s=>document.querySelector(s),c=$('canvas'),g=c.getContext('webgl2',{antialias:true,alpha:false});
+if(!g)throw Error('Enable WebGL 2 or open the supplied PNG preview.');
+const prog=g.createProgram();
+function shader(type,source){const s=g.createShader(type);g.shaderSource(s,source);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(prog,s)}
+shader(g.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 p;
+layout(location=1) in vec3 color;
+uniform vec4 pose;
+uniform vec2 pan;
+out vec3 shade;
+void main(){
+ vec3 a=p/vec3(90.,90.,500.);a.z-=17.;
+ float t=pose.x,b=sin(pose.y),d=cos(pose.y);
+ vec2 q=mat2(cos(t),-sin(t),sin(t),cos(t))*a.xy;
+ gl_Position=vec4(vec2(q.x,q.y*b+a.z*d)*pose.zw+pan,(q.y*d-a.z*b)/450.,1.);
+ shade=color;
+}`);
+shader(g.FRAGMENT_SHADER,`#version 300 es
+precision highp float;
+in vec3 shade;
+out vec4 frag;
+void main(){frag=vec4(shade,1.);}`);
+g.linkProgram(prog);if(!g.getProgramParameter(prog,g.LINK_STATUS))throw Error(g.getProgramInfoLog(prog));
+g.useProgram(prog);g.enable(g.DEPTH_TEST);g.clearColor(.957,.941,.91,1);
+const bytes=Uint8Array.from(atob('PAYLOAD'),x=>x.charCodeAt(0));
+const data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,data,g.STATIC_DRAW);
+g.enableVertexAttribArray(0);g.vertexAttribPointer(0,3,g.SHORT,false,10,0);
+g.enableVertexAttribArray(1);g.vertexAttribPointer(1,3,g.UNSIGNED_BYTE,true,10,6);
+const pose=g.getUniformLocation(prog,'pose'),pan=g.getUniformLocation(prog,'pan');
+let t=-.39,tilt=.81,z=1,x=0,y=0,queued=false;
+function draw(){queued=false;const w=c.width,h=c.height,s=z*Math.min(w/354,h/(350*Math.sin(tilt)+48*Math.cos(tilt)));
+g.viewport(0,0,w,h);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);
+g.uniform4f(pose,t,tilt,s/w,s/h);g.uniform2f(pan,x,y);g.drawArrays(g.TRIANGLES,0,data.byteLength/10)}
+function update(){if(!queued){queued=true;requestAnimationFrame(draw)}}
+new ResizeObserver(()=>{const r=Math.min(2,devicePixelRatio);c.width=Math.round(c.clientWidth*r);c.height=Math.round(c.clientHeight*r);update()}).observe(c);
+function zoom(a){const old=z;z=Math.max(.5,Math.min(6,z*a));x*=z/old;y*=z/old;update()}
+c.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.001))};
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId)};
+c.onpointermove=e=>{if(!c.hasPointerCapture(e.pointerId))return;if(e.shiftKey||e.buttons===2){x+=2*e.movementX/c.clientWidth;y-=2*e.movementY/c.clientHeight}else{t+=e.movementX*.009;tilt=Math.min(Math.PI/2,Math.max(.24,tilt+e.movementY*.009))}update()};
+c.oncontextmenu=e=>e.preventDefault();
+function reset(top){z=1;x=y=0;t=top?0:-.39;tilt=top?Math.PI/2:.81;update()}
+$('#home').onclick=()=>reset(false);$('#above').onclick=()=>reset(true);
+$('#more').onclick=()=>zoom(1.25);$('#less').onclick=()=>zoom(.8);
+$('#tip').textContent='Drag to orbit   •   Scroll to zoom   •   Shift-drag to pan';
+draw()
+})().catch(e=>document.querySelector('#tip').textContent=e.message)
+</script></html>

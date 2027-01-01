@@ -1,0 +1,10 @@
+numpy
+manifold3d==4.0.0
+pillow
+opencv-python-headless
+scipy
+numba
+pymupdf
+reportlab
+gerbonara
+shapely

@@ -1,8 +1,8 @@
-ALPINE MINE    /    V8.1     •     20 mm shell and shared playing spaces
+TIDEWATER    /    Integrated 20 mm shell and shared playing spaces
 
-Use the new base AND the new lid. The V7 lid and V8 base have different catches.
-Keep the V8 dock, both boards, receiver clamps, 6 × 2 magnets and ESP32
-cradle. The matching D600 base and dock use 6.00 mm magnet bores.
+Print one 03-Integrated-base per position after testing the controller
+fit section. Use the linked docks and 6.00 mm bores for 6 x 2 mm magnets.
+Read Assembly.pdf and the local instructions in each 3DPrint folder.
 Use one LCD - 6.2 mm pocket.stl for Summit, Forest, Fields, Pasture or
 Clay Hills. Desert uses an empty shell without the display or keeper.
 Print the keeper flat as supplied in PETG, 0.20 mm layers, four walls,
@@ -51,10 +51,8 @@ it to cure fully before refitting electronics. Skip repairs on steep slopes
 without a flat seat. These loose trees are optional for repairs only.
 
 FULL PRINT
-• One Base 20mm. Use D600 (6.00 mm bore confirmed for this build) with
-  the reference V8 dock.
-  Use PETG, 4 walls, 20% infill, floor down. Inspect the bridges over USB
-  and the four lower clip slots. Clear any strings and first-layer flare.
+• Use the ESP32-integral parts, floor down, PETG, 4 walls, 30% gyroid.
+  Inspect the bridge over the socket relief. Check all four clip slots.
 • One matching lid. Pick ONE workflow. The X2D project uses two
   0.4 mm nozzles. Slate goes on the right spool. Map Meadow, Ochre and
   Snow to your left AMS. Check purge volumes for the actual PLA colours.
@@ -66,7 +64,7 @@ FULL PRINT
 • Four matching clips. Print separate roads, lodges and tower halls in each
   player's color. Keep flat bottoms down. The miniature roofs are integral.
 
-ASSEMBLY   /   See Exploded.png and V8 wiring.pdf
+ASSEMBLY   /   See Assembly.pdf and V8 wiring.pdf
 1. Power off and remove the tile from its dock. Dry-fit the empty shell
    and all clips before installing electronics. The USB window goes at
    the back beneath the mountain. Remove clips and open the lid.
@@ -75,11 +73,10 @@ ASSEMBLY   /   See Exploded.png and V8 wiring.pdf
    and small pieces away from children and pets.
 3. Install the 48 mm receiver from inside, pads down and header left with
    USB at the rear. Fit the two toes down and inward with M2 × 5 screws.
-   The rear receiver clamp axis moved five degrees for cradle clearance.
-4. Fit the V6.1 cradle with two M2 × 6 screws and socket toward the rear.
-   Posts are now 5.4 tall. Check USB cable access off the dock. The plug
-   slot is 19 wide and starts 5.9 above the outside bottom. Use the same
-   5 V and GND pin mapping as V8. Do not power from USB and dock together.
+4. Fit the ESP32 with outward-bent headers, USB down toward the rear
+   opening. Seat the wide end of 02-Keeper over USB on all four stops.
+   Start four M2 x 12 screws. Tighten by hand only. See Assembly.pdf
+   page 8. Check insulated connectors and USB access off the dock.
 5. Fit the display face down in the upside-down lid. Point its white plug
    toward the front, away from USB. Lower the 6.2 mm keeper with the gap
    around the plug. Check the four brass fittings through the four small
@@ -88,12 +85,9 @@ ASSEMBLY   /   See Exploded.png and V8 wiring.pdf
    Start three M2 × 14 screws in the outer ears by hand. Snug evenly.
    Stop if the board rocks or the keeper puts pressure on the glass.
    Check the flex and glass. Tap existing M2 pilots carefully with a depth
-   stop. Limit pilot tapping to 4 mm in the base and 5 mm in the lid.
-6. Two recesses, each 7.4 wide × 25 long × 12 deep, are centered above
-   the two header rows. Maximum modeled jumper envelope per row is 5.6
-   wide × 22 long to a height of 31 from the outside base bottom. Leave
-   slack and route wires sideways below the lid or within the recesses.
-   Verify your jumper housings and bends. If the lid rocks, stop and reroute.
+   stop. Limit pilot tapping to 4 mm for receiver clamps and 5 mm in the lid.
+6. Check that jumper housings clear the lid and each other. Keep leads
+   off screw holes, clip openings and the header tips. Do not force a lid.
 7. Align the lid, press it level and insert four clips from OUTSIDE before
    seating this tile beside others. Remove the tile from the layout before
    removing clips. Always lift by the base. The top face sits 23 above
@@ -107,11 +101,6 @@ Roads span two tiles. The lodge and tower share a spot formed by three.
 Replace one marker with the other. A single unsupported sector is incomplete.
 Mix only tiles with matching 27 mm playing surfaces and aligned edge seats.
 
-Optional freestanding Shore strips fill exposed edges. Print one per exposed
-edge directly on the table, cable arch down and notches up. Stand outside the
-layout and look inward at the edge. Count land tiles touching the LEFT endpoint,
-then the RIGHT endpoint. Use that filename. For example, Shore 1-2 has one
-tile at left and two at right. One isolated hex uses six Shore 1-1 strips.
-Slide the straight notched edge against the docked tile. Butt matching end
-miters together. The strips do not lock into the tile. Keep the leads clear
-inside the arches. The blue border in Assembled.png illustrates this option.
+Use the twelve-section frame shown in Coast/Placement.png. All nine ships
+have twin bridges. Each bridge ends at a building seat. Leave room under
+the arches for leads. Take off the lift-off markers before moving the frame.
